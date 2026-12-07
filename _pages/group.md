@@ -9,8 +9,6 @@ nav_order: 4
 
 ## Current members
 
-At the University at Albany unless noted.
-
 **Research scientist** — Dr. [Chau Lam (Chris) Yu](https://www.linkedin.com/in/chau-lam-chris-yu-352aa9147/)
 
 **Post-doctoral research associates** — Dr. [Ali Khanjari](https://www.linkedin.com/in/ali-khanjari-b6268290/), Dr. [Kachinga Silwimba](https://www.linkedin.com/in/kachinga-silwimba/)
