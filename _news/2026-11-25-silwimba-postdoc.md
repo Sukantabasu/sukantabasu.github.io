@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Welcome to **Dr. [Kachinga Silwimba](https://www.linkedin.com/in/kachinga-silwimba/)**, who joined the group as a Post-doctoral Research Associate on November 16, 2026.
+Welcome to **Dr. [Kachinga Silwimba](https://www.linkedin.com/in/kachinga-silwimba/)**, who has joined the group as a Post-doctoral Research Associate.
